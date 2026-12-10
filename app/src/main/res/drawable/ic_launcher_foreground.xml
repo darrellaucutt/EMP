@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- LEFT HORN (Warm Cream / Soft Gold) -->
+    <path
+        android:fillColor="#FFE082"
+        android:pathData="M 43,42 C 40,31 32,24 28,18 C 36,21 47,29 48,39 Z" />
+    <!-- Left Horn Tip Highlight -->
+    <path
+        android:fillColor="#FFF59D"
+        android:pathData="M 33,24 C 30,20 28,18 28,18 C 31,20 34,22 36,24 Z" />
+
+    <!-- RIGHT HORN (Warm Cream / Soft Gold) -->
+    <path
+        android:fillColor="#FFE082"
+        android:pathData="M 65,42 C 68,31 76,24 80,18 C 72,21 61,29 60,39 Z" />
+    <!-- Right Horn Tip Highlight -->
+    <path
+        android:fillColor="#FFF59D"
+        android:pathData="M 75,24 C 78,20 80,18 80,18 C 77,20 74,22 72,24 Z" />
+
+    <!-- LEFT POINTED EAR (Friendly Cyan / Teal) -->
+    <path
+        android:fillColor="#26C6DA"
+        android:pathData="M 36,49 C 26,45 20,43 18,47 C 22,53 30,55 36,57 Z" />
+    <path
+        android:fillColor="#0097A7"
+        android:pathData="M 34,50 C 28,47 24,46 22,48 C 25,52 30,53 34,54 Z" />
+
+    <!-- RIGHT POINTED EAR (Friendly Cyan / Teal) -->
+    <path
+        android:fillColor="#26C6DA"
+        android:pathData="M 72,49 C 82,45 88,43 90,47 C 86,53 78,55 72,57 Z" />
+    <path
+        android:fillColor="#0097A7"
+        android:pathData="M 74,50 C 80,47 84,46 86,48 C 83,52 78,53 74,54 Z" />
+
+    <!-- IMP HEAD BASE (Vibrant Cyan / Turquoise) -->
+    <path
+        android:fillColor="#26C6DA"
+        android:pathData="M 54,35 C 36,35 32,47 32,59 C 32,71 42,79 54,79 C 66,79 76,71 76,59 C 76,47 72,35 54,35 Z" />
+
+    <!-- EYES (WHITE & NAVY PUPILS) -->
+    <!-- Left Eye White -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M 50.5,53 A 6.5,6.5 0 1 1 37.5,53 A 6.5,6.5 0 1 1 50.5,53 Z" />
+    <!-- Right Eye White -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M 70.5,53 A 6.5,6.5 0 1 1 57.5,53 A 6.5,6.5 0 1 1 70.5,53 Z" />
+
+    <!-- Left Pupil (Deep Slate Navy) -->
+    <path
+        android:fillColor="#0F172A"
+        android:pathData="M 47.5,53 A 3.5,3.5 0 1 1 40.5,53 A 3.5,3.5 0 1 1 47.5,53 Z" />
+    <!-- Right Pupil (Deep Slate Navy) -->
+    <path
+        android:fillColor="#0F172A"
+        android:pathData="M 67.5,53 A 3.5,3.5 0 1 1 60.5,53 A 3.5,3.5 0 1 1 67.5,53 Z" />
+
+    <!-- Eye Specular Highlights -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M 45,51.5 A 1,1 0 1 1 43,51.5 A 1,1 0 1 1 45,51.5 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M 65,51.5 A 1,1 0 1 1 63,51.5 A 1,1 0 1 1 65,51.5 Z" />
+
+    <!-- CHEEK BLUSH (Soft Coral Pink) -->
+    <path
+        android:fillColor="#FF8A80"
+        android:pathData="M 41,63 A 3,2 0 1 1 35,63 A 3,2 0 1 1 41,63 Z" />
+    <path
+        android:fillColor="#FF8A80"
+        android:pathData="M 73,63 A 3,2 0 1 1 67,63 A 3,2 0 1 1 73,63 Z" />
+
+    <!-- CHEEKY IMP SMILE -->
+    <!-- Open Mouth -->
+    <path
+        android:fillColor="#004D40"
+        android:pathData="M 43,65 C 43,65 54,76 65,65 C 65,65 54,70 43,65 Z" />
+    <!-- Tongue (Playful Pink) -->
+    <path
+        android:fillColor="#FF4081"
+        android:pathData="M 50,68 C 52,66 56,66 58,68 C 57,71 51,71 50,68 Z" />
+    <!-- Little Tooth -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M 46,65 L 48,68 L 50,65 Z" />
+
+    <!-- GLASSES (NAVY/CHARCOAL FRAMES) -->
+    <!-- Left Lens Tint -->
+    <path
+        android:fillColor="#25FFFFFF"
+        android:pathData="M 52,53 A 8,8 0 1 1 36,53 A 8,8 0 1 1 52,53 Z" />
+    <!-- Right Lens Tint -->
+    <path
+        android:fillColor="#25FFFFFF"
+        android:pathData="M 72,53 A 8,8 0 1 1 56,53 A 8,8 0 1 1 72,53 Z" />
+
+    <!-- Left Glasses Rim (Outline) -->
+    <path
+        android:strokeColor="#0F172A"
+        android:strokeWidth="3"
+        android:pathData="M 52.5,53 A 8.5,8.5 0 1 1 35.5,53 A 8.5,8.5 0 1 1 52.5,53 Z" />
+    <!-- Right Glasses Rim (Outline) -->
+    <path
+        android:strokeColor="#0F172A"
+        android:strokeWidth="3"
+        android:pathData="M 72.5,53 A 8.5,8.5 0 1 1 55.5,53 A 8.5,8.5 0 1 1 72.5,53 Z" />
+
+    <!-- Glasses Bridge -->
+    <path
+        android:strokeColor="#0F172A"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M 52.5,52 C 54,50.5 54,50.5 55.5,52" />
+
+    <!-- Glasses Arms (Temples) -->
+    <path
+        android:strokeColor="#0F172A"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M 35.5,53 L 30,51" />
+    <path
+        android:strokeColor="#0F172A"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M 72.5,53 L 78,51" />
+
+    <!-- Lens Glare Highlights -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round"
+        android:pathData="M 39,47 L 43,43" />
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round"
+        android:pathData="M 59,47 L 63,43" />
+
+</vector>
